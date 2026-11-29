@@ -1,0 +1,4 @@
+# Google AdSense Publisher Authorization File (ads.txt)
+# Deploy live first, apply at https://adsense.google.com, then add your approved record below:
+# google.com, pub-YOUR_APPROVED_ID, DIRECT, f08c47fec0942fa0
+
